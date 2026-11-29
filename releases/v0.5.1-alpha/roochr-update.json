@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "tag": "v0.5.1-alpha",
+  "channel": "alpha",
+  "package": "com.themaskdev.roochrrace",
+  "versionCode": 14,
+  "versionName": "0.5.1-alpha",
+  "signingCertSha256": "86d36f9926973ce508af87af688e8af2bb2bfe8c5e63e2c0dc10dd69229d2965",
+  "sourceSha": "65b7b5adb7d66b6f17d31a8eca45037510cf8565",
+  "assets": [
+    {
+      "platform": "android",
+      "arch": "arm64-v8a",
+      "file": "RoochrRace-0.5.1-alpha-android-arm64-debug.apk",
+      "size": 64559524,
+      "sha256": "1e2ba381c2d8b2990720da0dd03d3d6c34e13c1bd2774f43b9482a63b72cd7d1"
+    },
+    {
+      "platform": "windows",
+      "arch": "x86_64",
+      "file": "RoochrRace-0.5.1-alpha-windows-x64-debug.zip",
+      "size": 67093065,
+      "sha256": "ee470aa054afc417bf6ebe4c6c39d59fe175a93c6e697f6a07e9b5006967d543"
+    }
+  ]
+}
